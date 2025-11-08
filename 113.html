@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Lista ordenada</title>
+</head>
+<body>
+
+<script>
+
+  let datos = [];
+
+  for (let i = 1; i <= 7; i++) {
+    let dato = prompt("Ingresa el dato número " + i + ":");
+    datos.push(dato);
+  }
+
+  datos.sort();
+
+ 
+  document.write("<h2>Lista ordenada:</h2>");
+  document.write("<ol>");
+  for (let i = 0; i < datos.length; i++) {
+    document.write("<li>" + datos[i] + "</li>");
+  }
+  document.write("</ol>");
+</script>
+
+</body>
+</html>

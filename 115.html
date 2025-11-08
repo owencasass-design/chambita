@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Botones con funciones</title>
+  <script>
+    function holamundo() {
+      alert("¡Hola, mundo!");
+    }
+
+    function cuboNumero() {
+      let num = parseFloat(prompt("Ingresa un número:"));
+      let cubo = Math.pow(num, 3);
+      alert("El cubo de " + num + " es: " + cubo);
+    }
+
+    function verificarEdad() {
+      let edad = parseInt(prompt("¿Cuál es tu edad?"));
+      if (edad >= 18) {
+        alert("Eres mayor de edad.");
+      } else {
+        alert("Eres menor de edad.");
+      }
+    }
+
+    function crearTabla() {
+      let tabla = "<table border='1' cellspacing='0' cellpadding='5'>";
+      for (let i = 0; i < 3; i++) {
+        tabla += "<tr>";
+        for (let j = 0; j < 3; j++) {
+          tabla += "<td>Celda " + (i + 1) + "," + (j + 1) + "</td>";
+        }
+        tabla += "</tr>";
+      }
+      tabla += "</table>";
+      document.write(tabla);
+    }
+  </script>
+</head>
+
+<body>
+  <form>
+    <input type="button" value="Saludar" onclick="holamundo()"><br><br>
+    <input type="button" value="Cubo de un número" onclick="cuboNumero()"><br><br>
+    <input type="button" value="Verificar edad" onclick="verificarEdad()"><br><br>
+    <input type="button" value="Crear tabla 3x3" onclick="crearTabla()">
+  </form>
+</body>
+</html>

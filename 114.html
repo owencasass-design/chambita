@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Promedio de N números</title>
+</head>
+<body>
+
+<script>
+  // Pedimos cuántos números quiere promediar
+  let cantidad = parseInt(prompt("¿Cuántos números quieres promediar?"));
+  let suma = 0;
+
+  // Ciclo para pedir los números y sumarlos
+  for (let i = 1; i <= cantidad; i++) {
+    let num = parseFloat(prompt("Ingresa el número " + i + ":"));
+    suma += num;
+  }
+
+  // Calculamos el promedio
+  let promedio = suma / cantidad;
+
+  // Mostramos los resultados
+  document.write("<h2>Resultados</h2>");
+  document.write("La suma total es: " + suma + "<br>");
+  document.write("El promedio es: " + promedio.toFixed(2));
+</script>
+
+</body>
+</html>
